@@ -1,0 +1,1 @@
+Loaded data onto Power BI and prepared it. Cleaned and organised data through splitting columns, removing blank rows, merging columns, removing irrelevant columns and renaming columns.
