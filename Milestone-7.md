@@ -80,12 +80,21 @@ Legend = Products[Category]
 
 ![image](https://github.com/user-attachments/assets/7083257d-a82f-46ae-8f5d-d5b0a57285f2)
 
+## Task 6
+Created pop-out slicer toolbar.
 
+Added filter and back buttons to both open and close the slicer toolbar. For filter changed image and text to say "Open Slicer Panel". Added slicer pane. Added open and close in bookmarks and unchecked data to ensure bookmarks do not alter slicer state when opening and closing. Selected each button's action to correlate with relevant command. 
+
+Grouped each element with relevant bar (group 1: selection pane and filter button, group 2: slicer pane, slicers and back button). Selected slicer pane group to be at the top of the slicing order.
+
+Add two slicers: Products[Category]and Stores[Country]. Changed the titles to Product Category and Country but toggled these off to avoid repetition of titles. Both slicers in Vertical List slicer style and it is possible to select multiple items in the Product Category slicer and Select All for Country slicer.
+
+![image](https://github.com/user-attachments/assets/e077193c-a7db-41a4-b537-df658d583936)
 
 
 
 To Do:
 * Milestone 7, task 1 and 2: These do not work currently.
 * Milestone 7, task 3: Apply conditional formatting to the callout value (the number in the middle of the gauge), so that it shows as red if the target is not yet met, and black otherwise. You will need to use the gap measures for this. You may use different colours if it first better with your colour scheme.
-* *ADD SCREENSHOT AT END*
+* *ADD SCREENSHOT OF THESE TASKS AT END*
 
