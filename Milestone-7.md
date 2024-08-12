@@ -1,6 +1,8 @@
 # Milestone 7: Create a Product Detail page.
 
-## Task 1: Added gauge visuals for current vs target quarterly orders, revenue and profit. Created metrics for current quarter, for quarterly target for each area and one for the gap.
+## Task 1 
+Added gauge visuals for current vs target quarterly orders, revenue and profit. 
+Created metrics for current quarter, for quarterly target for each area and one for the gap.
 
 Current quarter example
 `Current Quarter Orders = 
@@ -16,15 +18,20 @@ Gap example
 `Orders Gap = [Current Quarter Orders] - [Target Orders]`
 
 Changed titles and centred text.
+
 Aligned gauges horizontally.
 
 
 
-## Task 2: Added filter state cards with rectangles as background.
+## Task 2 
+Added filter state cards with rectangles as background.
+
 Changed font size and removed background.
 
 Created new measures for filtering by category and country:
+
 `Category Selection = IF(ISFILTERED(Products[Category]), SELECTEDVALUE(Products[Category], "No Selection"), "No Selection")`
+
 `Country Selection = IF(ISFILTERED(Stores[Country]), SELECTEDVALUE(Stores[Country],"No Selection")`
 
 Done in preparation for inserting slicers.
