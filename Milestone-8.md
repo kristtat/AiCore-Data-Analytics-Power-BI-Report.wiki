@@ -1,5 +1,7 @@
 # Milestone 8
 
+Task description: The regional managers have requested a report page that allows them to easily check on the stores under their control, allowing them to see which of the stores they are responsible for are the most profitable, as well as which are on track to reach their quarterly profit and revenue targets.
+
 ## Task 1
 
 Added map visual. Did not have maps enabled, changed this.
