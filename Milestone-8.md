@@ -50,6 +50,9 @@ This was done to facilitate region managers checking on the progress of a given 
 
 Created a custom tooltip page, copied over the profit gauge visual, and set the visual's tooltip to the custom tooltip page. This was done so that it is possible to see each store's year-to-date profit performance against the profit target by hovering the mouse over a store on the map. 
 
+![image](https://github.com/user-attachments/assets/47eb22df-a004-4ff1-94be-721d25713f75)
+
+
 ![image](https://github.com/user-attachments/assets/71790b05-7b1f-471c-8f4b-fed54608b26c)
 
 
