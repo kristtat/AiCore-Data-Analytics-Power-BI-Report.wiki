@@ -1,4 +1,4 @@
-## Task description: 
+## Task description
 
 Create Metrics for Users Outside the Company Using SQL
 
@@ -20,9 +20,7 @@ Tried to save query but only saved results, learned that I have to highlight the
 Learned that as the "staff numbers" column has a space that this has to be in citation marks for the query to execute. 
 
 `SELECT SUM("staff numbers")
-
 FROM dim_stores
-
 WHERE country_code = 'GB';`
 
 #### Q2. Which month in 2022 has had the highest revenue?
@@ -31,11 +29,8 @@ Tried to use EXTRACT() initially but could not get this to work and ended up usi
 Tried to use TO_CHAR("Order Date"::DATE, 'YYYY') AS year, and reference this in WHERE clause but this caused an error due to the order of processing of queries.
 
 `SELECT 
-
     TO_CHAR("Order Date"::DATE, 'YYYY-MM') AS top_revenue_month,
-
     SUM(sale_price * "Product Quantity") AS total_revenue
-
 FROM 
     orders_powerbi
 INNER JOIN 
