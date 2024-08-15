@@ -82,30 +82,30 @@ SUM OVER calculates the total sales across the entire dataset without partitioni
 
 Added an ORDER BY to make clear the order of which types of stores had the highest sales by percentage.
 
-`DROP VIEW IF EXISTS sales_summary_by_store;
+DROP VIEW IF EXISTS sales_summary_by_store;
 
-CREATE VIEW sales_summary_by_store AS
-SELECT 
-    dim_stores.store_type,
-    SUM(sale_price * "Product Quantity") AS total_sales,
-    SUM(sale_price * "Product Quantity") * 
-    100.0 / NULLIF(SUM(SUM(sale_price * "Product Quantity")) OVER (), 0) 
-    AS percentage_of_total_sales,
-    COUNT("User ID") as count_of_orders
+`CREATE VIEW sales_summary_by_store AS`
+`SELECT `
+    `dim_stores.store_type,`
+    `SUM(sale_price * "Product Quantity") AS total_sales,`
+    `SUM(sale_price * "Product Quantity") * `
+    `100.0 / NULLIF(SUM(SUM(sale_price * "Product Quantity")) OVER (), 0) `
+    `AS percentage_of_total_sales,`
+    `COUNT("User ID") as count_of_orders`
 
-FROM orders_powerbi
+`FROM orders_powerbi`
 
-INNER JOIN 
-    dim_products ON orders_powerbi.product_code = dim_products.product_code
-INNER JOIN
-    dim_stores ON orders_powerbi."Store Code" = dim_stores."store code"
+`INNER JOIN `
+    `dim_products ON orders_powerbi.product_code = dim_products.product_code`
+`INNER JOIN`
+    `dim_stores ON orders_powerbi."Store Code" = dim_stores."store code"`
 
-GROUP BY
-    dim_stores.store_type
-ORDER BY 
-    percentage_of_total_sales DESC;
+`GROUP BY`
+    `dim_stores.store_type`
+`ORDER BY `
+    `percentage_of_total_sales DESC;`
 
-SELECT * FROM sales_summary_by_store;`
+`SELECT * FROM sales_summary_by_store;`
 
 #### Q5. Which product category generated the most profit for the "Wiltshire, UK" region in 2021?
 
