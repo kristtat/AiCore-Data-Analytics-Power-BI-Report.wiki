@@ -1,4 +1,4 @@
-# Milestone 7: Create a Product Detail page.
+Task description: Create a Product Detail page
 
 ## Task 1 
 Added gauge visuals for current vs target quarterly orders, revenue and profit. 
