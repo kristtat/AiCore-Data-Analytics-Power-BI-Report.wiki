@@ -1,4 +1,4 @@
-Task description: You have now added all the visuals needed for the report, but there are a few details left to add. Power BI has cross-highlighting set up by default on most visuals, so clicking on a region in one visual will automatically filter the others. This can be good for some situations but in others it can confuse the message you want to get across. You also need to finish the navigation bar you began earlier, so users can easily move between the different pages of the report by clicking on buttons. 
+Task description: Add Cross Filtering and Navigation 
 
 # Task 1 
 
