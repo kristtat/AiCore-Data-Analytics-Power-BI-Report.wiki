@@ -1,5 +1,3 @@
-# Milestone 8
-
 Task description: Create stores map page
 
 ## Task 1
